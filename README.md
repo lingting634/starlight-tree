@@ -60,7 +60,7 @@ python server.py
 
 项目无需构建。将 `index.html` 放在仓库根目录，在 **Settings → Pages → Deploy from a branch** 选择 `main` 和 `/ (root)`，保存后在 **Visit site** 查看部署结果。[GitHub Pages 配置说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-在 `DYillion/christmas-tree` 启用 Pages 后，可以选择 [从礼盒开始](https://dyillion.github.io/christmas-tree/) 或 [直接看圣诞树](https://dyillion.github.io/christmas-tree/?grown)。自己的站点也可以在网址末尾加上 `?grown` 跳过开场。
+本站已启用 GitHub Pages，可以选择 [从礼盒开始](https://lingting634.github.io/starlight-tree/) 或 [直接看圣诞树](https://lingting634.github.io/starlight-tree/?grown)。在网址末尾加上 `?grown` 可跳过开场礼盒动画。
 
 **发布前请检查文件列表。** Git 会按 [.gitignore](.gitignore) 排除私人相册、常见音频和导出的贺卡。用网页拖放上传时，请手动排除这些文件。Pages 上的访客可以从自己的设备选照片，无需公开 `photos/` 里的图片。
 
